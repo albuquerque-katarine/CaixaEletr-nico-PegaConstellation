@@ -5,9 +5,9 @@
 
 Projeto fictício desenvolvido em **Pega Platform (Constellation)** com o objetivo de simular o funcionamento básico de um **Caixa Eletrônico**, aplicando conceitos de **Case Type**, **Data Pages**, **Data Transform**, validações e regras declarativas.
 
-## **Vídeo de Demontração:**
+## **Demontração** Caixa Eletrônico - Pega Constellation
 
-<video src="Simulação-Caixa-Eletronico.mp4" width="640" height="360" controls></video>
+![alt text](Simulação-Caixa-Eletronico.gif)
 
 ## **Case Type:** CaixaEletronico
 
